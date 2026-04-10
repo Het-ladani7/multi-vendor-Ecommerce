@@ -1,0 +1,10 @@
+Admin: admin@example.com / password123
+Vendor: sahil@example.com / password123
+Customer: john@example.com / password123
+
+
+
+Role	Email	Password
+Admin	admin@example.com	1234
+Seller (Vendor)	sahil@example.com	1234
+Customer	john@example.com	1234
